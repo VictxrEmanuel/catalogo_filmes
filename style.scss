@@ -27,7 +27,7 @@ header{
 .movie{
     background-color: rgb(49, 48, 48);
     width: 300px;
-    height: 350px;
+    height: 360px;
     border-radius: 5%;
     
 }
@@ -40,6 +40,18 @@ header{
     background-color: aqua;
     padding: 10px 20px;
     position: relative;
+}
+
+.catalogo2{
+    display: flex; // coloca os itens lado a lado
+    justify-content: center; // centraliza horizontalmente
+    align-items: center; // centraliza verticalmente
+    gap: 20px; // espaço entre as divs
+    text-align: center;
+    background-color: aqua;
+    padding: 10px 20px;
+    position: relative;
+    margin-top: 50px;
 }
 
 .legend{
