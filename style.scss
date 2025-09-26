@@ -1,11 +1,7 @@
-/*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}*/
+
 
 body{
-    background-color: black;
+    background-color: #000000;
 
 }
 img{
@@ -13,10 +9,18 @@ img{
     height: 280px;
     margin-top: 10px;
     margin-bottom: 10px;
+    border-radius: 10px;
+}
+h1{
+    font-size: 80px;
+    margin: 0;
 }
 header{
-    color: white;
+    color: rgb(170, 5, 5);
     text-align: center;
+    
+    height: 100px;
+    
 }
 .descricao{
     color: white;
@@ -25,7 +29,7 @@ header{
 }
 
 .movie{
-    background-color: rgb(49, 48, 48);
+    //background-color: rgb(49, 48, 48);
     width: 300px;
     height: 360px;
     border-radius: 5%;
@@ -37,9 +41,10 @@ header{
     align-items: center; // centraliza verticalmente
     gap: 20px; // espaço entre as divs
     text-align: center;
-    background-color: aqua;
+    background-color:rgba(253, 0, 0, 0.185);
     padding: 10px 20px;
     position: relative;
+    border-radius: 30px;
 }
 
 .catalogo2{
@@ -48,20 +53,21 @@ header{
     align-items: center; // centraliza verticalmente
     gap: 20px; // espaço entre as divs
     text-align: center;
-    background-color: aqua;
+    background-color: rgba(253, 0, 0, 0.185);
     padding: 10px 20px;
     position: relative;
     margin-top: 50px;
+    border-radius: 30px;
 }
 
 .legend{
     position: absolute;
-    top: -10px;
+    top: 0px;
     left: 20px;
-    background: #fff;
+   // background: #fff;
     padding: 0 8px;
     font-weight: bold;
-    color: #333;
+    color: #ffffff;
     font-size: xx-large;
 }
 #descricao{
